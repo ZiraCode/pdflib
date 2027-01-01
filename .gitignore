@@ -1,0 +1,37 @@
+# Build
+.gradle/
+build/
+*/build/
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local
+local.properties
+.DS_Store
+
+# Signing keys and publishing credentials: never in the repository
+*.jks
+*.keystore
+*.asc
+*.gpg
+*.key
+*.p12
+*.pem
+.env
+.env.*
+keystore.properties
+gradle.properties.local
+# Credentials belong in ~/.gradle/gradle.properties or environment variables
+
+# Only the two public guides are tracked.
+*.md
+!/README.md
+!/README.es.md

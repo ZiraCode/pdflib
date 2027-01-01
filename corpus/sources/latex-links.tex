@@ -1,0 +1,35 @@
+% Test document for pdflib (CC0). Compile with pdfLaTeX; needs no extra files.
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=red]{hyperref}
+
+\begin{document}
+
+\title{Documento de prueba con enlaces}
+\author{ZiraCode}
+\date{}
+\maketitle
+
+\tableofcontents
+\newpage
+
+\section{Introducción}\label{sec:intro}
+Este texto tiene un enlace web: \url{https://example.com/ruta?a=1} y otro con
+texto propio: \href{https://github.com/ZiraCode}{perfil de ZiraCode}.
+
+Salto interno a la sección \ref{sec:final} en la página \pageref{sec:final}.
+También un salto al \hyperref[sec:medio]{apartado intermedio}.
+
+\newpage
+\section{Apartado intermedio}\label{sec:medio}
+\subsection{Un subapartado}
+Texto de relleno. Ver otra vez la sección \ref{sec:intro}.
+
+\newpage
+\section{Final}\label{sec:final}
+Fin del documento. Nota al pie con enlace\footnote{Véase la
+sección~\ref{sec:intro}.}.
+
+\end{document}

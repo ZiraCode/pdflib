@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+ xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+ xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+ xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0"
+ office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.text">
+ <office:meta><dc:title>Guía de la cafetería La Esquina</dc:title><dc:language>es-ES</dc:language></office:meta>
+ <office:styles>
+  <style:default-style style:family="paragraph">
+   <style:paragraph-properties fo:margin-bottom="0.2cm"/>
+   <style:text-properties fo:font-size="12pt" fo:language="es" fo:country="ES"/>
+  </style:default-style>
+  <style:style style:name="Standard" style:family="paragraph" style:class="text"/>
+  <style:style style:name="Text_20_body" style:display-name="Text body" style:family="paragraph" style:parent-style-name="Standard" style:class="text">
+   <style:paragraph-properties fo:margin-bottom="0.25cm" fo:line-height="115%" fo:text-align="justify"/>
+  </style:style>
+  <style:style style:name="Title" style:family="paragraph" style:parent-style-name="Standard" style:class="chapter">
+   <style:paragraph-properties fo:text-align="center" fo:margin-bottom="0.8cm"/>
+   <style:text-properties fo:font-size="26pt" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="Heading_20_1" style:display-name="Heading 1" style:family="paragraph" style:parent-style-name="Standard" style:next-style-name="Text_20_body" style:default-outline-level="1" style:class="text">
+   <style:paragraph-properties fo:margin-top="0.4cm" fo:margin-bottom="0.4cm"/>
+   <style:text-properties fo:font-size="20pt" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="Heading_20_2" style:display-name="Heading 2" style:family="paragraph" style:parent-style-name="Standard" style:next-style-name="Text_20_body" style:default-outline-level="2" style:class="text">
+   <style:paragraph-properties fo:margin-top="0.3cm" fo:margin-bottom="0.2cm"/>
+   <style:text-properties fo:font-size="15pt" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="Contents_20_Heading" style:display-name="Contents Heading" style:family="paragraph" style:parent-style-name="Standard" style:class="index">
+   <style:text-properties fo:font-size="16pt" fo:font-weight="bold"/>
+  </style:style>
+  <style:style style:name="Contents_20_1" style:display-name="Contents 1" style:family="paragraph" style:parent-style-name="Standard" style:class="index">
+   <style:paragraph-properties><style:tab-stops><style:tab-stop style:position="17cm" style:type="right" style:leader-style="dotted" style:leader-text="."/></style:tab-stops></style:paragraph-properties>
+  </style:style>
+  <style:style style:name="Contents_20_2" style:display-name="Contents 2" style:family="paragraph" style:parent-style-name="Contents_20_1" style:class="index">
+   <style:paragraph-properties fo:margin-left="0.5cm"/>
+  </style:style>
+  <style:style style:name="Internet_20_link" style:display-name="Internet link" style:family="text">
+   <style:text-properties fo:color="#000080" style:text-underline-style="solid" style:text-underline-width="auto" style:text-underline-color="font-color"/>
+  </style:style>
+  <text:outline-style style:name="Outline">
+   <text:outline-level-style text:level="1" style:num-format=""/>
+   <text:outline-level-style text:level="2" style:num-format=""/>
+  </text:outline-style>
+ </office:styles>
+ <office:automatic-styles>
+  <style:style style:name="H1break" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
+  </style:style>
+  <style:page-layout style:name="pm1">
+   <style:page-layout-properties fo:page-width="21cm" fo:page-height="29.7cm" fo:margin-top="2cm" fo:margin-bottom="2cm" fo:margin-left="2cm" fo:margin-right="2cm"/>
+  </style:page-layout>
+ </office:automatic-styles>
+ <office:master-styles><style:master-page style:name="Standard" style:page-layout-name="pm1"/></office:master-styles>
+ <office:body><office:text>
+  <text:h text:style-name="Heading_20_1" text:outline-level="1">Presentación</text:h>
+  <text:p text:style-name="Text_20_body">Esta guía describe una cafetería imaginaria llamada La Esquina, abierta de lunes a sábado en una calle tranquila. Sirve para probar la extracción de texto: tiene acentos (café, niño, señal, pingüino), ligaduras (oficina, final, difícil, flor, afluencia) y cifras como 1 234,56 euros.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Por qué existe esta guía</text:h>
+  <text:p text:style-name="Text_20_body">Aquí se habla de café de especialidad, de pan del día y de una pequeña oficina en la trastienda donde se llevan las cuentas.</text:p>
+  <text:p text:style-name="Text_20_body">El texto es original del proyecto pdflib y se publica bajo CC0.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Horario</text:h>
+  <text:p text:style-name="Text_20_body">La cafetería abre a las siete y media y cierra a las ocho de la tarde. Los sábados el horario se acorta y la última consumición se sirve a las dos.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Días festivos</text:h>
+  <text:p text:style-name="Text_20_body">En festivos se cuelga un aviso en la puerta con una semana de antelación. El aviso indica también si el obrador hará pedidos especiales.</text:p>
+  <text:p text:style-name="Text_20_body">Durante el verano se abre una hora más tarde porque la afluencia de clientes baja mucho por la mañana.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">La carta</text:h>
+  <text:p text:style-name="Text_20_body">La carta cabe en una sola hoja: bebidas calientes, bebidas frías, bollería y tres platos sencillos para el mediodía.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Bebidas calientes</text:h>
+  <text:p text:style-name="Text_20_body">Cada bebida indica su precio con impuestos incluidos. Un cortado cuesta 1,40 euros y un té con leche 1,60 euros.</text:p>
+  <text:p text:style-name="Text_20_body">Las infusiones se sirven en tetera de cristal para que se vea el color. La de menta y la de jengibre son las más pedidas.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">El café</text:h>
+  <text:p text:style-name="Text_20_body">El café de especialidad llega cada quince días de un tostador pequeño de la provincia. Se guarda en botes opacos y se muele justo antes de preparar cada taza.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Tueste y molienda</text:h>
+  <text:p text:style-name="Text_20_body">La molienda se ajusta dos veces al día porque la humedad cambia el tiempo de extracción. El objetivo son unos veinticinco segundos por espresso.</text:p>
+  <text:p text:style-name="Text_20_body">Quien quiera llevarse café en grano puede comprar bolsas de 250 gramos en el mostrador.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">El obrador</text:h>
+  <text:p text:style-name="Text_20_body">El pan se hornea por la mañana temprano con masa madre de centeno. La hogaza grande pesa un kilo y se vende entera o por mitades.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Masa madre</text:h>
+  <text:p text:style-name="Text_20_body">La bollería es sencilla: cruasanes, caracolas de canela y una magdalena de limón que es la favorita de los niños del barrio.</text:p>
+  <text:p text:style-name="Text_20_body">Lo que sobra al final del día se dona a un comedor social cercano.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Pedidos</text:h>
+  <text:p text:style-name="Text_20_body">Los pedidos de tartas se hacen con dos días de antelación. Se apuntan en un cuaderno con el nombre, el sabor, el tamaño y la hora de recogida.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Pedidos por teléfono</text:h>
+  <text:p text:style-name="Text_20_body">Para encargos grandes se pide una señal del veinte por ciento. Si el cliente cancela con más de un día de antelación se devuelve la señal entera.</text:p>
+  <text:p text:style-name="Text_20_body">Las tartas más pedidas son la de queso y la de zanahoria.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Precios y facturas</text:h>
+  <text:p text:style-name="Text_20_body">Cada venta genera un tique. Si el cliente necesita factura, se le pide su nombre fiscal y se emite en la oficina antes de que se marche.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Formas de pago</text:h>
+  <text:p text:style-name="Text_20_body">Se aceptan efectivo, tarjeta y pago con el móvil. Los pagos con tarjeta inferiores a dos euros también se aceptan sin recargo.</text:p>
+  <text:p text:style-name="Text_20_body">Una factura de ejemplo del mes pasado sumaba 1 234,56 euros por un encargo de catering para una reunión de vecinos.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">El local</text:h>
+  <text:p text:style-name="Text_20_body">El local tiene seis mesas dentro y cuatro en la terraza. La barra es baja en uno de sus extremos para atender a personas en silla de ruedas.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Accesibilidad</text:h>
+  <text:p text:style-name="Text_20_body">La entrada no tiene escalones y el aseo está adaptado. Hay una rampa móvil para la terraza cuando se monta la tarima de verano.</text:p>
+  <text:p text:style-name="Text_20_body">Las flores de las mesas se cambian los lunes.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Proveedores</text:h>
+  <text:p text:style-name="Text_20_body">La leche viene de una cooperativa del valle y se recibe tres veces por semana. También hay bebida de avena y de soja para quien la prefiera.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Leche y fruta</text:h>
+  <text:p text:style-name="Text_20_body">El café de especialidad se paga al tostador por transferencia el primer día de cada mes, según la factura que envía por correo.</text:p>
+  <text:p text:style-name="Text_20_body">La fruta para los zumos se compra en el mercado municipal, a dos calles de la cafetería.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Limpieza</text:h>
+  <text:p text:style-name="Text_20_body">Al cerrar se vacían las tolvas del molinillo, se purga el grupo de la cafetera y se limpian las jarras de vapor con agua caliente.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Cierre del día</text:h>
+  <text:p text:style-name="Text_20_body">Los suelos se friegan con un producto neutro. Una vez por semana se hace una limpieza a fondo del horno y de la cámara frigorífica.</text:p>
+  <text:p text:style-name="Text_20_body">La lista de tareas está colgada junto a la puerta de la oficina y se firma cada noche.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Personal</text:h>
+  <text:p text:style-name="Text_20_body">Trabajan cuatro personas en dos turnos. El turno de mañana abre, hornea y prepara la bollería; el de tarde atiende la terraza y cierra.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Turnos</text:h>
+  <text:p text:style-name="Text_20_body">Cada persona tiene dos días libres seguidos a la semana. Los cambios de turno se apuntan en el cuadrante con al menos tres días de margen.</text:p>
+  <text:p text:style-name="Text_20_body">Las vacaciones se reparten en enero para que todo el mundo sepa sus fechas con tiempo.</text:p>
+  <text:h text:style-name="H1break" text:outline-level="1">Despedida</text:h>
+  <text:p text:style-name="Text_20_body">Esta es la última página de la guía. Si algo no está claro, lo mejor es preguntar en la barra.</text:p>
+  <text:h text:style-name="Heading_20_2" text:outline-level="2">Contacto</text:h>
+  <text:p text:style-name="Text_20_body">La guía se revisa cada otoño. La próxima revisión cambiará el horario de verano y añadirá dos tartas nuevas a la carta.</text:p>
+  <text:p text:style-name="Text_20_body">Fin del documento.</text:p>
+ </office:text></office:body>
+</office:document>

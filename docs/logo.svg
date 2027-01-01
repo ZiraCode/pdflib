@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 64 64" role="img" aria-label="pdflib">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F7B5F"/>
+  <path fill="#fff" d="M17 12h20l10 10v30H17z"/>
+  <path fill="#9FE5CD" d="M37 12v10h10z"/>
+  <path fill="#0F7B5F" d="M22 23h10v3H22zm0 7h15v3H22zm0 7h7v3h-7z"/>
+  <circle cx="40" cy="40" r="9" stroke="#fff" stroke-width="3" fill="#9FE5CD"/>
+  <path d="M46 46l7 7" stroke="#073D39" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="8" stroke="#073D39" stroke-width="4" fill="none"/>
+</svg>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="next_match">Next match for “café de especialidad”</string>
+    <string name="open_failed">Could not open the sample document.</string>
+</resources>
